@@ -2,7 +2,7 @@
 title: "Гороскоп для Рыб на декабрь 2026 года"
 date: "2026-12-07"
 excerpt: "Декабрь для Рыб: дать форму творческой идее, упростить декабрьские планы и не отдавать последнюю свободную неделю чужим срочным делам."
-coverImage: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+coverImage: "/horoscope-covers/2026-12/goroskop-ryby-na-dekabr-2026.svg"
 category: "Гороскопы"
 tags: ["Рыбы", "Гороскоп", "Декабрь 2026"]
 toc: false

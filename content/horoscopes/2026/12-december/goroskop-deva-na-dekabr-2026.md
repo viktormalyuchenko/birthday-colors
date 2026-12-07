@@ -2,7 +2,7 @@
 title: "Гороскоп для Девы на декабрь 2026 года"
 date: "2026-12-07"
 excerpt: "Девам полезно выбрать, что действительно стоит перепроверить перед праздниками, сверить январские расходы и оставить себе дни без дел."
-coverImage: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+coverImage: "/horoscope-covers/2026-12/goroskop-deva-na-dekabr-2026.svg"
 category: "Гороскопы"
 tags: ["Дева","Гороскоп","Декабрь 2026"]
 toc: false

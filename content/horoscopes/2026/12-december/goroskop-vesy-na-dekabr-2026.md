@@ -2,7 +2,7 @@
 title: "Гороскоп для Весов на декабрь 2026 года"
 date: "2026-12-07"
 excerpt: "Гороскоп Весов на декабрь: договориться о праздниках без лишних уступок, распределить расходы и оставить время на собственные планы."
-coverImage: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+coverImage: "/horoscope-covers/2026-12/goroskop-vesy-na-dekabr-2026.svg"
 category: "Гороскопы"
 tags: ["Весы", "Гороскоп", "Декабрь 2026"]
 toc: false

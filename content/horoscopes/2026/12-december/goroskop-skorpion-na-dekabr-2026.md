@@ -2,7 +2,7 @@
 title: "Гороскоп для Скорпиона на декабрь 2026 года"
 date: "2026-12-07"
 excerpt: "Скорпионам в декабре полезно прояснить цену работы, вернуться к отложенному разговору и освободить место для того, что хочется взять в новый год."
-coverImage: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+coverImage: "/horoscope-covers/2026-12/goroskop-skorpion-na-dekabr-2026.svg"
 category: "Гороскопы"
 tags: ["Скорпион", "Гороскоп", "Декабрь 2026"]
 toc: false

@@ -2,7 +2,7 @@
 title: "Гороскоп для Рака на неделю с 7 по 13 декабря 2026 года"
 date: "2026-12-07"
 excerpt: "Неделя для Раков: разделить домашние дела, не менять планы из-за одной просьбы и найти спокойный способ побыть с близкими."
-coverImage: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+coverImage: "/horoscope-covers/2026-12/goroskop-rak-na-nedelyu-7-13-dekabrya-2026.svg"
 category: "Гороскопы"
 tags: ["Рак", "Гороскоп", "Декабрь 2026", "7–13 декабря 2026"]
 toc: false
