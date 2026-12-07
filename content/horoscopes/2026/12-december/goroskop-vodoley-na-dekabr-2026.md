@@ -2,7 +2,7 @@
 title: "Гороскоп для Водолея на декабрь 2026 года"
 date: "2026-12-07"
 excerpt: "Водолеям в декабре: довести до проверки одну идею, сделать встречи проще и подготовить к январю продолжение вместо ещё одного списка планов."
-coverImage: "/horoscope-covers/2026-12/goroskop-vodoley-na-dekabr-2026.svg"
+coverImage: "https://images.unsplash.com/photo-1764957078984-5891a7c24cf2"
 category: "Гороскопы"
 tags: ["Водолей", "Гороскоп", "Декабрь 2026"]
 toc: false

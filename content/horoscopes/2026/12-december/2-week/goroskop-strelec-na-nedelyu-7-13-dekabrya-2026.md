@@ -2,7 +2,7 @@
 title: "Гороскоп для Стрельца на неделю с 7 по 13 декабря 2026 года"
 date: "2026-12-07"
 excerpt: "Как Стрельцам успеть попробовать новое, проверить общий план на удобство и не превратить короткую поездку в список дел."
-coverImage: "/horoscope-covers/2026-12/goroskop-strelec-na-nedelyu-7-13-dekabrya-2026.svg"
+coverImage: "https://images.unsplash.com/photo-1609182734343-4305e4a7271b"
 category: "Гороскопы"
 tags: ["Стрелец", "Гороскоп", "Декабрь 2026", "7–13 декабря 2026"]
 toc: false

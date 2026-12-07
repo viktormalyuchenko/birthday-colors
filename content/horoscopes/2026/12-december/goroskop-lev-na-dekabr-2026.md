@@ -2,7 +2,7 @@
 title: "Гороскоп для Льва на декабрь 2026 года"
 date: "2026-12-07"
 excerpt: "Декабрь для Львов: как подвести итоги без гонки, договориться о своей роли на работе и устроить праздник, на котором не нужно быть ведущим."
-coverImage: "/horoscope-covers/2026-12/goroskop-lev-na-dekabr-2026.svg"
+coverImage: "https://images.unsplash.com/photo-1769884622214-07a53598e99f"
 category: "Гороскопы"
 tags: ["Лев", "Гороскоп", "Декабрь 2026"]
 toc: false

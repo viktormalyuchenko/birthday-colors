@@ -2,7 +2,7 @@
 title: "Гороскоп для Тельца на декабрь 2026 года"
 date: "2026-12-07"
 excerpt: "Как Тельцам решить, на какие покупки и домашние планы хватит декабря, и договориться с близкими до предпраздничной спешки."
-coverImage: "/horoscope-covers/2026-12/goroskop-telets-na-dekabr-2026.svg"
+coverImage: "https://images.unsplash.com/photo-1771098524431-145dd28755bc"
 category: "Гороскопы"
 tags: ["Телец","Гороскоп","Декабрь 2026"]
 toc: false

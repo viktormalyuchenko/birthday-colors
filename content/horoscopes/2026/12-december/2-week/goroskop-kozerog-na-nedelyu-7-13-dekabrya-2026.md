@@ -2,7 +2,7 @@
 title: "Гороскоп для Козерога на неделю с 7 по 13 декабря 2026 года"
 date: "2026-12-07"
 excerpt: "Козерогам пригодятся реалистичный срок, понятная просьба к близким и выходной, который не станет резервным рабочим днём."
-coverImage: "/horoscope-covers/2026-12/goroskop-kozerog-na-nedelyu-7-13-dekabrya-2026.svg"
+coverImage: "https://images.unsplash.com/photo-1784407914203-5c273f44e1bb"
 category: "Гороскопы"
 tags: ["Козерог","Гороскоп","Декабрь 2026","7–13 декабря 2026"]
 toc: false

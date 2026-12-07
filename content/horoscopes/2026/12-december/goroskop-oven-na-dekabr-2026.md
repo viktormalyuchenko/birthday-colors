@@ -2,7 +2,7 @@
 title: "Гороскоп для Овна на декабрь 2026 года"
 date: "2026-12-07"
 excerpt: "Декабрь для Овнов: какие дела закончить до праздников, как не перегрузить себя обещаниями и что оставить на январь."
-coverImage: "/horoscope-covers/2026-12/goroskop-oven-na-dekabr-2026.svg"
+coverImage: "https://images.unsplash.com/photo-1780995175298-5b1abe9642cc"
 category: "Гороскопы"
 tags: ["Овен", "Гороскоп", "Декабрь 2026"]
 toc: false

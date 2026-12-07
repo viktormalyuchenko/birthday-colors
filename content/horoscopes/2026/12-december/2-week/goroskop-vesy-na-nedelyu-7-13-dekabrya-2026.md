@@ -2,7 +2,7 @@
 title: "Гороскоп для Весов на неделю с 7 по 13 декабря 2026 года"
 date: "2026-12-07"
 excerpt: "Весам на неделе 7–13 декабря пригодится ясная договорённость: как разделить дела, выбрать место встречи и управиться с подарками."
-coverImage: "/horoscope-covers/2026-12/goroskop-vesy-na-nedelyu-7-13-dekabrya-2026.svg"
+coverImage: "https://images.unsplash.com/photo-1768813282031-2aec62eee8b7"
 category: "Гороскопы"
 tags: ["Весы", "Гороскоп", "Декабрь 2026", "7–13 декабря 2026"]
 toc: false

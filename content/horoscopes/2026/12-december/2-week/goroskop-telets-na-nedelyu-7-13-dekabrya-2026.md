@@ -2,7 +2,7 @@
 title: "Гороскоп для Тельца на неделю с 7 по 13 декабря 2026 года"
 date: "2026-12-07"
 excerpt: "У Тельцов неделя про удобные договорённости, покупки без спешки и один свободный вечер в предновогоднем календаре."
-coverImage: "/horoscope-covers/2026-12/goroskop-telets-na-nedelyu-7-13-dekabrya-2026.svg"
+coverImage: "https://images.unsplash.com/photo-1770138428747-3909e5fadf39"
 category: "Гороскопы"
 tags: ["Телец","Гороскоп","Декабрь 2026","7–13 декабря 2026"]
 toc: false

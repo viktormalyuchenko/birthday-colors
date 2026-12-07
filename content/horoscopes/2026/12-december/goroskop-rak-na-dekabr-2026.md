@@ -2,7 +2,7 @@
 title: "Гороскоп для Рака на декабрь 2026 года"
 date: "2026-12-07"
 excerpt: "Раки в декабре могут пересмотреть семейные традиции, закончить одну важную рабочую историю и устроить праздники так, чтобы самим отдохнуть."
-coverImage: "/horoscope-covers/2026-12/goroskop-rak-na-dekabr-2026.svg"
+coverImage: "https://images.unsplash.com/photo-1768471194920-49f86d8a2e16"
 category: "Гороскопы"
 tags: ["Рак", "Гороскоп", "Декабрь 2026"]
 toc: false

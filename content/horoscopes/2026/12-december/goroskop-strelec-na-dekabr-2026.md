@@ -2,7 +2,7 @@
 title: "Гороскоп для Стрельца на декабрь 2026 года"
 date: "2026-12-07"
 excerpt: "Декабрь для Стрельцов: какую идею попробовать до Нового года, как спланировать поездку и почему стоит оставить в расписании свободное время."
-coverImage: "/horoscope-covers/2026-12/goroskop-strelec-na-dekabr-2026.svg"
+coverImage: "https://images.unsplash.com/photo-1658816849623-57ff49aee765"
 category: "Гороскопы"
 tags: ["Стрелец", "Гороскоп", "Декабрь 2026"]
 toc: false

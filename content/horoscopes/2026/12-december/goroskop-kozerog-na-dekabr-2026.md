@@ -2,7 +2,7 @@
 title: "Гороскоп для Козерога на декабрь 2026 года"
 date: "2026-12-07"
 excerpt: "Декабрь для Козерогов: закрыть год без лишних обещаний, заранее договориться об оплате и выбрать праздники, на которых можно отдохнуть."
-coverImage: "/horoscope-covers/2026-12/goroskop-kozerog-na-dekabr-2026.svg"
+coverImage: "https://images.unsplash.com/photo-1793779390870-8446d81d84ed"
 category: "Гороскопы"
 tags: ["Козерог","Гороскоп","Декабрь 2026"]
 toc: false

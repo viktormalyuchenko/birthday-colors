@@ -2,7 +2,7 @@
 title: "Гороскоп для Близнецов на декабрь 2026 года"
 date: "2026-12-07"
 excerpt: "Декабрь для Близнецов: выбрать идею, над которой стоит поработать, упростить встречи и не теряться в предновогодних предложениях."
-coverImage: "/horoscope-covers/2026-12/goroskop-bliznecy-na-dekabr-2026.svg"
+coverImage: "https://images.unsplash.com/photo-1608306680606-871907587b27"
 category: "Гороскопы"
 tags: ["Близнецы", "Гороскоп", "Декабрь 2026"]
 toc: false
