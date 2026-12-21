@@ -3,7 +3,8 @@ import colorsExtensions from "@/data/japanese_extensions.json";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import ShareModal from "@/components/ShareModal";
+import BirthdayFinder from "@/components/BirthdayFinder";
+import BirthPoster from "@/components/BirthPoster";
 import ColorDataGrid from "@/components/ColorDataGrid";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
@@ -17,8 +18,8 @@ function getContrastColor(hexcolor: string) {
   const g = parseInt(hex.substring(2, 4), 16);
   const b = parseInt(hex.substring(4, 6), 16);
 
-  const yiq = (r * 299 + g * 587 + b * 114) / 1000;
-  return yiq >= 128 ? "#111827" : "#ffffff";
+  const [red,green,blue]=[r,g,b].map(n=>n/255).map(n=>n<=0.04045?n/12.92:((n+0.055)/1.055)**2.4);
+  return 0.2126*red+0.7152*green+0.0722*blue > 0.179 ? "#000000" : "#ffffff";
 }
 
 const MONTH_DECLENSIONS = [
@@ -50,9 +51,6 @@ export async function generateMetadata({
     MONTH_DECLENSIONS[parseInt(colorInfo.date.split("-")[0], 10) - 1];
   const prettyDate = `${day} ${month}`;
 
-  // Убираем решетку из HEX для передачи в URL
-  const cleanHex = (colorInfo.hex || "cccccc").replace("#", "");
-
   return {
     title: `${prettyDate} — Цвет души ${colorInfo.ru_name} | Японский календарь`,
     description: `Ваш цветовой гороскоп на ${prettyDate}. Цвет: ${colorInfo.ru_name}. Узнайте скрытые черты вашего характера и судьбы.`,
@@ -61,7 +59,7 @@ export async function generateMetadata({
       description: colorInfo.ru_feature,
       images: [
         {
-          url: `/api/og?title=${encodeURIComponent(colorInfo.ru_name)}&hex=${cleanHex}&subtitle=${encodeURIComponent(prettyDate)}&system=colorstrology.ru`,
+          url: `/api/card/${resolvedParams.id}?format=og`,
           width: 1200,
           height: 630,
           alt: `Цвет ${colorInfo.ru_name}`,
@@ -98,10 +96,10 @@ export default async function ColorPage({
       style={{ backgroundColor: colorInfo.hex || "#f3f4f6" }}
     >
       <div
-        className="w-full max-w-5xl relative z-10 pt-8"
+        className="w-full max-w-5xl relative z-10 pt-2"
         style={{ color: textColor }}
       >
-        <div className="mb-10">
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
           <Breadcrumbs
             items={[
               { label: "Японский календарь", href: "/japanese-colors" },
@@ -109,44 +107,17 @@ export default async function ColorPage({
             ]}
             textColor={textColor}
           />
+          <BirthPoster key={resolvedParams.id} name={colorInfo.ru_name}
+            date={dateText} hex={colorInfo.hex} ink={textColor} words={colorInfo.ru_keywords} feature={colorInfo.ru_feature}/>
         </div>
 
-        <div className="text-center mb-12">
-          {/* Явное применение цвета текста, убрал opacity, чтобы избежать глюков прозрачности */}
-          <h3
-            className="text-xl md:text-3xl font-light mb-4 uppercase tracking-widest"
-            style={{ color: textColor }}
-          >
-            {dateText}
-          </h3>
-          {/* Убрал drop-shadow, так как белый drop-shadow на белом фоне давал эффект свечения */}
-          <h1
-            className="text-5xl sm:text-7xl lg:text-9xl font-black mb-4 tracking-tighter font-serif"
-            style={{ color: textColor }}
-          >
-            {colorInfo.ru_name}
-          </h1>
-          <h2
-            className="text-2xl md:text-4xl font-light font-serif italic"
-            style={{ color: textColor }}
-          >
-            {colorInfo.en_name}
-          </h2>
-        </div>
-
-        <div
-          className="text-center text-xl md:text-3xl font-medium mb-12 p-8 rounded-3xl backdrop-blur-md"
-          style={{
-            border: `1px solid ${borderColor}`,
-            backgroundColor: glassBgColor,
-            color: textColor,
-          }}
-        >
-          "{colorInfo.ru_feature}"
-        </div>
-
-        {/* Остальные блоки аналогично с жестким цветом */}
-        <div className="grid md:grid-cols-3 gap-6 mb-12">
+        <header className="mb-6 text-center">
+          <h1 className="font-serif font-black text-3xl sm:text-5xl [overflow-wrap:anywhere]">{dateText} — {colorInfo.ru_name}</h1>
+          <p className="mt-2 text-sm">{colorInfo.en_name} · {colorInfo.hex}</p>
+        </header>
+        <p className="mb-8 text-center text-xl font-serif">{colorInfo.ru_feature}</p>
+        {/* Описание */}
+        <div className="grid md:grid-cols-3 gap-6 mb-6">
           <div
             className="md:col-span-2 p-8 rounded-3xl backdrop-blur-md"
             style={{
@@ -265,14 +236,7 @@ export default async function ColorPage({
             hsb={colorInfo.hsb}
             textColor={textColor}
           />
-          <ShareModal
-            colorHex={colorInfo.hex || "#cccccc"}
-            colorName={colorInfo.ru_name}
-            colorEnName={colorInfo.en_name}
-            dateText={dateText}
-            textColor={textColor}
-            feature={colorInfo.ru_feature}
-          />
+
         </div>
         {/* БЛОК ПЕРЕЛИНКОВКИ ДЛЯ SEO */}
         <div
@@ -317,6 +281,10 @@ export default async function ColorPage({
             </Link>
           </div>
         </div>
+        <details className="my-10 mx-auto max-w-md">
+          <summary className="text-center cursor-pointer font-bold py-3">Проверить другую дату</summary>
+          <BirthdayFinder japaneseOnly initial={resolvedParams.id}/>
+        </details>
       </div>
     </main>
   );

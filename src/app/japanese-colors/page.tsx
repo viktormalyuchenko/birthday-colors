@@ -1,3 +1,4 @@
+import BirthdayFinder from "@/components/BirthdayFinder";
 import Link from "next/link";
 import colorsData from "@/data/birthday_colors.json";
 import MonthNav from "@/components/MonthNav";
@@ -61,20 +62,57 @@ export default function JapaneseColorsPage() {
   return (
     <main className="min-h-screen bg-slate-50 text-gray-900">
       {/* ХЕРО БЛОК */}
-      <section className="bg-gradient-to-br from-red-900 via-rose-900 to-slate-900 text-white py-20 px-4 text-center">
+      <section className="bg-gradient-to-br from-red-900 via-rose-900 to-slate-900 text-white py-10 px-4 text-center">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl md:text-7xl font-black mb-6 tracking-tight font-serif drop-shadow-lg">
+          <h1 className="text-4xl md:text-6xl font-black mb-6 tracking-tight font-serif drop-shadow-lg">
             Японский календарь цветов
           </h1>
           <p className="text-xl font-light text-rose-100 mb-6 max-w-2xl mx-auto leading-relaxed">
-            Система 誕生色 (Tanjoshoku). 366 уникальных оттенков, вдохновленных
-            природой, временами года и традиционной поэзией Японии.
+            Выберите день и месяц, чтобы получить свою карточку цвета рождения.
           </p>
+          <div className="mx-auto max-w-md"><BirthdayFinder japaneseOnly /></div>
         </div>
       </section>
 
       <div className="max-w-7xl mx-auto px-4 py-12">
         <MonthNav />
+
+
+
+        {/* СЕТКА МЕСЯЦЕВ */}
+        {groupedByMonth.map((monthDays: any[], index: number) => (
+          <section key={index} id={`month-${index}`} className="mb-20">
+            <h2 className="text-3xl font-black mb-6 text-gray-800 border-b-2 border-gray-100 pb-2 font-serif">
+              {MONTH_NAMES[index]}
+            </h2>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+              {monthDays.map((item) => {
+                const day = parseInt(item.date.split("-")[1], 10);
+                return (
+                  <Link
+                    href={`/${item.date_mmdd}`}
+                    key={item.date_mmdd}
+                    prefetch={false}
+                    className="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col"
+                  >
+                    <div
+                      className="h-28 w-full transition-transform group-hover:scale-105 origin-bottom"
+                      style={{ backgroundColor: item.hex || "#e5e7eb" }}
+                    />
+                    <div className="p-3 bg-white z-10">
+                      <p className="text-xs font-bold text-rose-500 mb-1 uppercase tracking-wider">
+                        {day} {MONTH_DECLENSIONS[index]}
+                      </p>
+                      <p className="text-sm font-bold text-gray-900 leading-tight">
+                        {item.ru_name}
+                      </p>
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+        ))}
 
         <section className="mb-16 rounded-3xl border border-rose-100 bg-white p-6 shadow-sm md:p-9">
           <div className="mb-7 flex flex-col justify-between gap-3 md:flex-row md:items-end">
@@ -133,42 +171,6 @@ export default function JapaneseColorsPage() {
             </Link>
           </div>
         </section>
-
-        {/* СЕТКА МЕСЯЦЕВ */}
-        {groupedByMonth.map((monthDays: any[], index: number) => (
-          <section key={index} id={`month-${index}`} className="mb-20">
-            <h2 className="text-3xl font-black mb-6 text-gray-800 border-b-2 border-gray-100 pb-2 font-serif">
-              {MONTH_NAMES[index]}
-            </h2>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
-              {monthDays.map((item) => {
-                const day = parseInt(item.date.split("-")[1], 10);
-                return (
-                  <Link
-                    href={`/${item.date_mmdd}`}
-                    key={item.date_mmdd}
-                    prefetch={false}
-                    className="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col"
-                  >
-                    <div
-                      className="h-28 w-full transition-transform group-hover:scale-105 origin-bottom"
-                      style={{ backgroundColor: item.hex || "#e5e7eb" }}
-                    />
-                    <div className="p-3 bg-white z-10">
-                      <p className="text-xs font-bold text-rose-500 mb-1 uppercase tracking-wider">
-                        {day} {MONTH_DECLENSIONS[index]}
-                      </p>
-                      <p className="text-sm font-bold text-gray-900 leading-tight">
-                        {item.ru_name}
-                      </p>
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
-          </section>
-        ))}
-
         {/* СЕО БЛОК (В самом низу) */}
         <article className="mt-24 pt-12 border-t border-gray-200 prose prose-lg prose-rose max-w-4xl mx-auto text-gray-700">
           <h2 className="text-3xl font-black font-serif text-gray-900">

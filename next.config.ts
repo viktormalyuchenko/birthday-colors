@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig = {
+  serverExternalPackages: ["@napi-rs/canvas"],
+  outputFileTracingIncludes: {
+    "/api/card/*": ["./node_modules/@fontsource/roboto/files/roboto-{latin,cyrillic}-{500,700,900}-normal.woff"],
+  },
   async redirects() {
     return [
       {
