@@ -48,6 +48,18 @@ export default function HoroscopesIndex() {
           найти свежие прогнозы.
         </p>
 
+        <section className="mb-8 rounded-3xl bg-white border border-indigo-100 p-6">
+          <Link
+            href="/horoscopes/goroskop-na-2027-god"
+            className="text-xl font-bold text-indigo-700 hover:underline"
+          >
+            Гороскоп на 2027 год для всех знаков зодиака
+          </Link>
+          <p className="mt-2 text-sm text-gray-600">
+            Годовые прогнозы, ключевые периоды и цвет года для каждого знака.
+          </p>
+        </section>
+
         {/* КАТАЛОГ С ФИЛЬТРАМИ (Идет первым!) */}
         <section className="mb-20">
           <ForecastCatalog initialPosts={allPosts} />
