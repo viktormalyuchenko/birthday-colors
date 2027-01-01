@@ -42,3 +42,6 @@ next-env.d.ts
 
 
 src/app/seo-urls/
+
+# Generated IndexNow verification file (do not commit)
+/public/indexnow-*.txt
